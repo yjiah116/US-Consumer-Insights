@@ -1,0 +1,13 @@
+geography,geography_type,geo_fips,year,rpp_all_items,base,table
+Arkansas,State,05000,2022,86.962,U.S. all items=100,SARPP
+Arkansas,State,05000,2023,86.888,U.S. all items=100,SARPP
+Arkansas,State,05000,2024,86.75,U.S. all items=100,SARPP
+Arkansas,State,05000,2025,86.075,U.S. all items=100,SARPP
+Virginia,State,51000,2022,101.764,U.S. all items=100,SARPP
+Virginia,State,51000,2023,101.57,U.S. all items=100,SARPP
+Virginia,State,51000,2024,100.976,U.S. all items=100,SARPP
+Virginia,State,51000,2025,99.307,U.S. all items=100,SARPP
+"Washington-Arlington-Alexandria, DC-VA-MD-WV (Metropolitan Statistical Area)",Metro,47900,2022,111.034,U.S. all items=100,MARPP
+"Washington-Arlington-Alexandria, DC-VA-MD-WV (Metropolitan Statistical Area)",Metro,47900,2023,109.498,U.S. all items=100,MARPP
+"Washington-Arlington-Alexandria, DC-VA-MD-WV (Metropolitan Statistical Area)",Metro,47900,2024,108.811,U.S. all items=100,MARPP
+"Washington-Arlington-Alexandria, DC-VA-MD-WV (Metropolitan Statistical Area)",Metro,47900,2025,107.68,U.S. all items=100,MARPP

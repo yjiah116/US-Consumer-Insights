@@ -1,0 +1,6 @@
+variable,metric,published_percent,calculated_percent,difference_percentage_points,population,weight,status
+INF3_a,Switched to cheaper products,62,62.23299087073432,0.23299087073431934,All U.S. adult respondents,weight,PASS
+INF3_b,Used less or stopped using products,60,59.71228855301272,-0.2877114469872808,All U.S. adult respondents,weight,PASS
+INF3_e,Delayed a major purchase,46,45.58637396454393,-0.413626035456069,All U.S. adult respondents,weight,PASS
+INF3_c,Reduced savings,41,41.03221971793291,0.032219717932910896,All U.S. adult respondents,weight,PASS
+BNPL1,Used BNPL in past year,16,16.48912872694641,0.4891287269464115,All U.S. adult respondents,weight,PASS

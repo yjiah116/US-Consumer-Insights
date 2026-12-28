@@ -1,0 +1,7 @@
+pandas>=2.0,<3
+pypdf>=4,<7
+pyarrow>=14,<24
+plotly>=5,<7
+matplotlib>=3.8,<4
+statsmodels>=0.14,<0.15
+streamlit>=1.32,<2

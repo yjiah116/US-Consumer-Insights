@@ -1,0 +1,45 @@
+income_group,group_n,variable,category,category_n,weighted_percent,suppressed
+"Under $10,000",472,EF1,No three-month emergency funds,403.0,86.97570522050624,False
+"Under $10,000",472,EF1,Has three-month emergency funds,69.0,13.024294779493747,False
+"Under $10,000",472,B2,Finding it difficult to get by,143.0,30.375636697886225,False
+"Under $10,000",472,B2,Just getting by,159.0,35.25112105210153,False
+"Under $10,000",472,B2,Doing okay,124.0,25.11095206209779,False
+"Under $10,000",472,B2,Living comfortably,46.0,9.262290187914445,False
+"Under $10,000",472,ppagecat,18–24,70.0,17.543892018191038,False
+"Under $10,000",472,ppagecat,25–34,129.0,30.16832630297402,False
+"Under $10,000",472,ppagecat,35–44,88.0,20.110184578002904,False
+"Under $10,000",472,ppagecat,45–54,61.0,11.891980265280427,False
+"Under $10,000",472,ppagecat,55–64,59.0,9.757733843691037,False
+"Under $10,000",472,ppagecat,65–74,,,True
+"Under $10,000",472,ppagecat,75+,,,True
+"Under $10,000",472,ppeducat,Less than high school,169.0,41.95288442048288,False
+"Under $10,000",472,ppeducat,High school/GED,190.0,40.946903682155494,False
+"Under $10,000",472,ppeducat,Some college/associate,80.0,13.077442092107828,False
+"Under $10,000",472,ppeducat,Bachelor or higher,33.0,4.022769805253794,False
+"Under $10,000",472,ppemploy,Working full time,81.0,18.36226838060343,False
+"Under $10,000",472,ppemploy,Working part time,100.0,20.87264607246741,False
+"Under $10,000",472,ppemploy,Not working,291.0,60.76508554692915,False
+"Under $10,000",472,L0_b,No child under 18 in household,325.0,66.56585590108142,False
+"Under $10,000",472,L0_b,Child under 18 in household,147.0,33.43414409891858,False
+"$150,000 or more",3634,EF1,No three-month emergency funds,839.0,25.835199436462393,False
+"$150,000 or more",3634,EF1,Has three-month emergency funds,2795.0,74.1648005635376,False
+"$150,000 or more",3634,B2,Finding it difficult to get by,64.0,2.1928188974435336,False
+"$150,000 or more",3634,B2,Just getting by,225.0,6.905463320270872,False
+"$150,000 or more",3634,B2,Doing okay,1202.0,34.664070000030364,False
+"$150,000 or more",3634,B2,Living comfortably,2143.0,56.23764778225524,False
+"$150,000 or more",3634,ppagecat,18–24,152.0,6.519996311741427,False
+"$150,000 or more",3634,ppagecat,25–34,368.0,11.955494471329564,False
+"$150,000 or more",3634,ppagecat,35–44,686.0,20.72169954228348,False
+"$150,000 or more",3634,ppagecat,45–54,713.0,19.09182059333007,False
+"$150,000 or more",3634,ppagecat,55–64,864.0,21.791758310337702,False
+"$150,000 or more",3634,ppagecat,65–74,534.0,12.708367305132086,False
+"$150,000 or more",3634,ppagecat,75+,317.0,7.210863465845681,False
+"$150,000 or more",3634,ppeducat,Less than high school,32.0,1.5975720223449952,False
+"$150,000 or more",3634,ppeducat,High school/GED,275.0,11.52812695202125,False
+"$150,000 or more",3634,ppeducat,Some college/associate,718.0,23.40468054548073,False
+"$150,000 or more",3634,ppeducat,Bachelor or higher,2609.0,63.46962048015305,False
+"$150,000 or more",3634,ppemploy,Working full time,2251.0,62.24050137749095,False
+"$150,000 or more",3634,ppemploy,Working part time,412.0,12.111996835575505,False
+"$150,000 or more",3634,ppemploy,Not working,971.0,25.64750178693355,False
+"$150,000 or more",3634,L0_b,No child under 18 in household,2666.0,72.46907419809004,False
+"$150,000 or more",3634,L0_b,Child under 18 in household,968.0,27.53092580190997,False

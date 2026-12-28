@@ -1,0 +1,5 @@
+model,n,low_income_percent,high_income_percent,high_minus_low_pp,standardization,converged
+M2 economic and household,12934,48.03982391906946,35.624433517889436,-12.415390401180026,Full 2025 weighted sample,True
+M2 plus emergency funds,12934,44.25222611949571,37.57453896704163,-6.677687152454077,Full 2025 weighted sample,True
+M2 plus financial well-being,12934,36.815632671087876,44.231926301104316,7.41629363001644,Full 2025 weighted sample,True
+M3 financial circumstances,12934,36.56150239692837,44.3666646052632,7.805162208334835,Full 2025 weighted sample,True

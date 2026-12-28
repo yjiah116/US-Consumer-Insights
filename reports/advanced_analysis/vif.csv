@@ -1,0 +1,23 @@
+term,vif
+"C(ppagecat, Treatment(reference=1))[T.2]",2.6528780217215413
+"C(ppagecat, Treatment(reference=1))[T.3]",3.065879031863046
+"C(ppagecat, Treatment(reference=1))[T.4]",2.6602179045098886
+"C(ppagecat, Treatment(reference=1))[T.5]",2.8883173810093528
+"C(ppagecat, Treatment(reference=1))[T.6]",2.944573572588388
+"C(ppagecat, Treatment(reference=1))[T.7]",2.4378534204061864
+"C(ppeducat, Treatment(reference=1))[T.2]",3.4795102021166264
+"C(ppeducat, Treatment(reference=1))[T.3]",3.7839791122598414
+"C(ppeducat, Treatment(reference=1))[T.4]",5.000315719195373
+"C(ppinc7, Treatment(reference=1))[T.2]",2.924362171322292
+"C(ppinc7, Treatment(reference=1))[T.3]",4.482573554906112
+"C(ppinc7, Treatment(reference=1))[T.4]",4.712710859991083
+"C(ppinc7, Treatment(reference=1))[T.5]",4.375024284395681
+"C(ppinc7, Treatment(reference=1))[T.6]",5.853520380230496
+"C(ppinc7, Treatment(reference=1))[T.7]",7.919399092634047
+"C(ppemploy, Treatment(reference=1))[T.2]",1.2270748635131297
+"C(ppemploy, Treatment(reference=1))[T.3]",1.799259931802977
+"C(L0_b, Treatment(reference=0))[T.1]",1.358870042652568
+"C(EF1, Treatment(reference=0))[T.1]",1.4800617455258385
+"C(B2, Treatment(reference=1))[T.2]",2.6877021664893608
+"C(B2, Treatment(reference=1))[T.3]",4.039767867906476
+"C(B2, Treatment(reference=1))[T.4]",4.558439475356831

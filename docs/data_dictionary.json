@@ -1,0 +1,679 @@
+[
+  {
+    "variable": "shedid",
+    "research_name": "shedid",
+    "research_area": "identity and weights",
+    "codebook_description": "SHED ID",
+    "codebook_pdf_page": 2,
+    "stata_label": "",
+    "dtype_on_read": "object",
+    "value_labels": {},
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "weight",
+    "research_name": "weight",
+    "research_area": "identity and weights",
+    "codebook_description": "Post-stratification weight - Main qualified respondents scaled to sample size",
+    "codebook_pdf_page": 2,
+    "stata_label": "Post-stratification weight - Main qualified respondents scaled to sample size (n",
+    "dtype_on_read": "float64",
+    "value_labels": {},
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "weight_pop",
+    "research_name": "weight_pop",
+    "research_area": "identity and weights",
+    "codebook_description": "Post-stratification weight - Main qualified respondents scaled to U.S. population",
+    "codebook_pdf_page": 2,
+    "stata_label": "Post-stratification weight - Main qualified respondents scaled to U.S. populatio",
+    "dtype_on_read": "float64",
+    "value_labels": {},
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF4",
+    "research_name": "inf4",
+    "research_area": "price response",
+    "codebook_description": "Overall, have changes in the prices you pay compared to last year made your financial situation worse, better, or had little to no effect?",
+    "codebook_pdf_page": 80,
+    "stata_label": "Overall, have changes in the prices you pay compared to last year made your fina",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "1": "Much worse",
+      "2": "Somewhat worse",
+      "3": "Little or no effect",
+      "4": "Somewhat better",
+      "5": "Much better"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF3_a",
+    "research_name": "inf3_a",
+    "research_area": "price response",
+    "codebook_description": "Switched to cheaper products - Did you take any of the following actions because of increase in prices over the past 12 months?",
+    "codebook_pdf_page": 80,
+    "stata_label": "Switched to cheaper products - Did you take any of the following actions because",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF3_b",
+    "research_name": "inf3_b",
+    "research_area": "price response",
+    "codebook_description": "Used less or stopped using products - Did you take any of the following actions because of increases in prices over the past 12 months?",
+    "codebook_pdf_page": 80,
+    "stata_label": "Used less or stopped using products - Did you take any of the following actions ",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF3_c",
+    "research_name": "inf3_c",
+    "research_area": "price response",
+    "codebook_description": "Reduced savings - Did you take any of the following actions because of increases in prices over the past 12 months?",
+    "codebook_pdf_page": 80,
+    "stata_label": "Reduced savings - Did you take any of the following actions because of increases",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF3_d",
+    "research_name": "inf3_d",
+    "research_area": "price response",
+    "codebook_description": "Increased borrowing - Did you take any of the following actions because of increases in prices over the past 12 months?",
+    "codebook_pdf_page": 81,
+    "stata_label": "Increased borrowing - Did you take any of the following actions because of incre",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF3_e",
+    "research_name": "inf3_e",
+    "research_area": "price response",
+    "codebook_description": "Delayed a major purchase - Did you take any of the following actions because of increases in prices over the past 12 months?",
+    "codebook_pdf_page": 81,
+    "stata_label": "Delayed a major purchase - Did you take any of the following actions because of ",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "INF3_f",
+    "research_name": "inf3_f",
+    "research_area": "price response",
+    "codebook_description": "Worked more or got another job - Did you take any of the following actions because of increases in prices over the past 12 months?",
+    "codebook_pdf_page": 81,
+    "stata_label": "Worked more or got another job - Did you take any of the following actions becau",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "I20",
+    "research_name": "i20",
+    "research_area": "spending context",
+    "codebook_description": "In the past month, would you say that your [and your spouse’s or partner’s] total spending was:",
+    "codebook_pdf_page": 79,
+    "stata_label": "In the past month, would you say that your and your spouse’s or partner’s total ",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "1": "Less than your income",
+      "2": "The same as your income",
+      "3": "More than your income"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "I21_a",
+    "research_name": "i21_a",
+    "research_area": "spending context",
+    "codebook_description": "Total monthly income - Compared to a year ago, have each of the following [for you and your spouse or partner] increased, decreased, or stayed about the same?",
+    "codebook_pdf_page": 79,
+    "stata_label": "Total monthly income - Compared to a year ago, have each of the following [for y",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "1": "Decreased",
+      "2": "About the same",
+      "3": "Increased"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "I21_b",
+    "research_name": "i21_b",
+    "research_area": "spending context",
+    "codebook_description": "Total monthly spending - Compared to a year ago, have each of the following [for you and your spouse or partner] increased, decreased, or stayed about the same?",
+    "codebook_pdf_page": 79,
+    "stata_label": "Total monthly spending - Compared to a year ago, have each of the following [for",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "1": "Decreased",
+      "2": "About the same",
+      "3": "Increased"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "B2",
+    "research_name": "b2",
+    "research_area": "spending context",
+    "codebook_description": "Overall, which one of the following best describes how well you are managing financially these days?",
+    "codebook_pdf_page": 5,
+    "stata_label": "Overall, which one of the following best describes how well you are managing fin",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "1": "Finding it difficult to get by",
+      "2": "Just getting by",
+      "3": "Doing okay",
+      "4": "Living comfortably"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "ppagecat",
+    "research_name": "ppagecat",
+    "research_area": "demographics",
+    "codebook_description": "Age - 7 Categories",
+    "codebook_pdf_page": 98,
+    "stata_label": "Age - 7 Categories",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "1": "18-24",
+      "2": "25-34",
+      "3": "35-44",
+      "4": "45-54",
+      "5": "55-64",
+      "6": "65-74",
+      "7": "75+",
+      "99": "Under 18"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "ppinc7",
+    "research_name": "ppinc7",
+    "research_area": "demographics",
+    "codebook_description": "Household Income",
+    "codebook_pdf_page": 100,
+    "stata_label": "Household Income",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "1": "Less than $10,000",
+      "2": "$10,000 to $24,999",
+      "3": "$25,000 to $49,999",
+      "4": "$50,000 to $74,999",
+      "5": "$75,000 to $99,999",
+      "6": "$100,000 to $149,999",
+      "7": "$150,000 or more"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "ppemploy",
+    "research_name": "ppemploy",
+    "research_area": "demographics",
+    "codebook_description": "Current Employment Status",
+    "codebook_pdf_page": 99,
+    "stata_label": "Current Employment Status",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "1": "Working full-time",
+      "2": "Working part-time",
+      "3": "Not working"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "ppeducat",
+    "research_name": "ppeducat",
+    "research_area": "demographics",
+    "codebook_description": "Education (4 Categories)",
+    "codebook_pdf_page": 98,
+    "stata_label": "Education (4 Categories)",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "1": "No high school diploma or GED",
+      "2": "High school graduate (high school diploma or the equivalent GED)",
+      "3": "Some college or Associate's degree",
+      "4": "Bachelor's degree or higher"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "ppreg4",
+    "research_name": "ppreg4",
+    "research_area": "demographics",
+    "codebook_description": "Region 4 - Based on State of Residence",
+    "codebook_pdf_page": 101,
+    "stata_label": "Region 4 - Based on State of Residence",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "1": "Northeast",
+      "2": "Midwest",
+      "3": "South",
+      "4": "West"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL1",
+    "research_name": "bnpl1",
+    "research_area": "BNPL adoption",
+    "codebook_description": "In the past year, have you used a “Buy Now, Pay Later” service to buy something?",
+    "codebook_pdf_page": 55,
+    "stata_label": "In the past year, have you used a “Buy Now Pay Later” service to buy something?",
+    "dtype_on_read": "int8",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "All qualified 2025 respondents",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_a",
+    "research_name": "bnpl4_a",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Avoid interest charges -Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 56,
+    "stata_label": "Avoid interest charges - Thinking about the most recent time you used a Buy Now ",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_b",
+    "research_name": "bnpl4_b",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Wanted to spread out payments - Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the Following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 56,
+    "stata_label": "Wanted to spread out payments - Thinking about the most recent time you used a B",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_c",
+    "research_name": "bnpl4_c",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Wanted a fixed number of payments - Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the Following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 56,
+    "stata_label": "Wanted a fixed number of payments - Thinking about the most recent time you used",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_d",
+    "research_name": "bnpl4_d",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Convenience - Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 56,
+    "stata_label": "Convenience - Thinking about the most recent time you used a Buy Now Pay Later s",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_e",
+    "research_name": "bnpl4_e",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Only way I could afford it - Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 57,
+    "stata_label": "Only way I could afford it  - Thinking about the most recent time you used a Buy",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_f",
+    "research_name": "bnpl4_f",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Only accepted payment method I had - Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 57,
+    "stata_label": "Only accepted payment method I had - Thinking about the most recent time you use",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL4_g",
+    "research_name": "bnpl4_g",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Did not want to use a credit card - Thinking about the most recent time you used a Buy Now, Pay Later service, were each of the Following a reason why you chose to finance the purchase in this way?",
+    "codebook_pdf_page": 57,
+    "stata_label": "Did not want to use a credit card  - Thinking about the most recent time you use",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "No",
+      "1": "Yes"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL5",
+    "research_name": "bnpl5",
+    "research_area": "BNPL motivations",
+    "codebook_description": "Thinking about the most recent time you used a Buy Now Pay Later service, which of the following was the most important reason why",
+    "codebook_pdf_page": 57,
+    "stata_label": "Thinking about the most recent time you used a Buy Now Pay Later service, which ",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "1": "Avoid interest charges",
+      "2": "Wanted to spread out payments",
+      "3": "Wanted a fixed number of payments",
+      "4": "Convenience",
+      "5": "Only way I could afford it",
+      "6": "Only accepted payment method I had",
+      "7": "Did not want to use a credit card"
+    },
+    "eligible_population": "BNPL users with a valid BNPL5 value; questionnaire includes conditional display and auto-punching",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_a",
+    "research_name": "bnpl6_a",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Clothing or accessories - In the past year, when you have used Buy Now, Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 58,
+    "stata_label": "Clothing or accessories - In the past year, when you have used Buy Now Pay Later",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Clothing or accessories"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_b",
+    "research_name": "bnpl6_b",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Groceries or food delivery - In the past year, when you have used Buy Now, Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 58,
+    "stata_label": "Groceries or food delivery  - In the past year, when you have used Buy Now Pay L",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Groceries or food delivery"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_c",
+    "research_name": "bnpl6_c",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Travel expenses (e.g. flights or hotels) -In the past year, when you have used Buy Now, Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 58,
+    "stata_label": "Travel expenses (e.g. flights or hotels) - In the past year, when you have used ",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Travel expenses (e.g. flights or hotels)"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_d",
+    "research_name": "bnpl6_d",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Furniture or appliances - In the past year, when you have used Buy Now, Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 59,
+    "stata_label": "Furniture or appliances  - In the past year, when you have used Buy Now Pay Late",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Furniture or appliances"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_e",
+    "research_name": "bnpl6_e",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Electronics - In the past year, when you have used Buy Now Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 59,
+    "stata_label": "Electronics - In the past year, when you have used Buy Now Pay Later, which of t",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Electronics"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_f",
+    "research_name": "bnpl6_f",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Medical or veterinary procedures -In the past year, when you have used Buy Now, Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 59,
+    "stata_label": "Medical or veterinary procedures - In the past year, when you have used Buy Now ",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Medical or veterinary procedures"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  },
+  {
+    "variable": "BNPL6_g",
+    "research_name": "bnpl6_g",
+    "research_area": "BNPL purchase categories",
+    "codebook_description": "Other (please specify) - In the past year, when you have used Buy Now, Pay Later, which of the following have you used it for?",
+    "codebook_pdf_page": 59,
+    "stata_label": "Other (please specify) - In the past year, when you have used Buy Now Pay Later,",
+    "dtype_on_read": "object",
+    "value_labels": {
+      "-1": "Refused",
+      "0": "Not selected",
+      "1": "Other (please specify)"
+    },
+    "eligible_population": "Past-year BNPL users (BNPL1=1)",
+    "missing_convention": "Stata .; determine routing or item missingness from questionnaire; do not recode to zero",
+    "weight": "weight for cross-sectional estimates; weight_pop for population totals",
+    "transformation": "Preserve source codes; derive analysis indicators with explicit denominators",
+    "methodological_note": "Codebook wording and Stata labels require final manual review before analysis."
+  }
+]

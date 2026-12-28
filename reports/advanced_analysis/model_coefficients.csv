@@ -1,0 +1,53 @@
+model,term,log_odds,odds_ratio
+M1 demographics,Intercept,0.03422734261289856,1.034819838633981
+M1 demographics,"C(ppagecat, Treatment(reference=1))[T.2]",0.21966995899298228,1.2456655420266722
+M1 demographics,"C(ppagecat, Treatment(reference=1))[T.3]",0.3225117785894011,1.3805911521801177
+M1 demographics,"C(ppagecat, Treatment(reference=1))[T.4]",0.19003639406423128,1.2092936079656325
+M1 demographics,"C(ppagecat, Treatment(reference=1))[T.5]",-0.23448266849392138,0.7909799426462654
+M1 demographics,"C(ppagecat, Treatment(reference=1))[T.6]",-0.6649171674646653,0.5143161280511104
+M1 demographics,"C(ppagecat, Treatment(reference=1))[T.7]",-1.0190518332059775,0.360937006463765
+M1 demographics,"C(ppeducat, Treatment(reference=1))[T.2]",-0.13193784799549046,0.8763954631214829
+M1 demographics,"C(ppeducat, Treatment(reference=1))[T.3]",0.03081983775088572,1.0312996858774115
+M1 demographics,"C(ppeducat, Treatment(reference=1))[T.4]",-0.27432523739670067,0.7600848270454587
+M2 economic and household,Intercept,-0.1392083944901064,0.8700466966269182
+M2 economic and household,"C(ppagecat, Treatment(reference=1))[T.2]",0.09549546837187967,1.1002038363079958
+M2 economic and household,"C(ppagecat, Treatment(reference=1))[T.3]",0.23467919630207895,1.2645030464044407
+M2 economic and household,"C(ppagecat, Treatment(reference=1))[T.4]",0.21695889154225367,1.2422930323374424
+M2 economic and household,"C(ppagecat, Treatment(reference=1))[T.5]",-0.14371551742543542,0.8661341130766725
+M2 economic and household,"C(ppagecat, Treatment(reference=1))[T.6]",-0.6240929081290658,0.5357471800869668
+M2 economic and household,"C(ppagecat, Treatment(reference=1))[T.7]",-0.9857266007607058,0.3731679842647907
+M2 economic and household,"C(ppeducat, Treatment(reference=1))[T.2]",-0.03760125931535534,0.963096890251395
+M2 economic and household,"C(ppeducat, Treatment(reference=1))[T.3]",0.2894437323684813,1.3356842834015141
+M2 economic and household,"C(ppeducat, Treatment(reference=1))[T.4]",0.17250641453106824,1.1882794428459458
+M2 economic and household,"C(ppinc7, Treatment(reference=1))[T.2]",0.36285427734470543,1.437426378389878
+M2 economic and household,"C(ppinc7, Treatment(reference=1))[T.3]",0.4514466482304821,1.5705826234046847
+M2 economic and household,"C(ppinc7, Treatment(reference=1))[T.4]",0.04564898369039878,1.0467069352600797
+M2 economic and household,"C(ppinc7, Treatment(reference=1))[T.5]",0.06567484957926421,1.0678794392613036
+M2 economic and household,"C(ppinc7, Treatment(reference=1))[T.6]",-0.1599067619370004,0.8522232449065931
+M2 economic and household,"C(ppinc7, Treatment(reference=1))[T.7]",-0.5383274157980326,0.5837237634794473
+M2 economic and household,"C(ppemploy, Treatment(reference=1))[T.2]",0.0242017661108577,1.0244970058150598
+M2 economic and household,"C(ppemploy, Treatment(reference=1))[T.3]",-0.08190748700484819,0.9213571922671427
+M2 economic and household,"C(L0_b, Treatment(reference=0))[T.1]",0.20553659366916519,1.2281839238957357
+M3 financial circumstances,Intercept,0.3318647128198043,1.3935643043738417
+M3 financial circumstances,"C(ppagecat, Treatment(reference=1))[T.2]",0.04514288833685068,1.046177335768843
+M3 financial circumstances,"C(ppagecat, Treatment(reference=1))[T.3]",0.20524388545148486,1.2278244769774882
+M3 financial circumstances,"C(ppagecat, Treatment(reference=1))[T.4]",0.16554813996212617,1.180039768421896
+M3 financial circumstances,"C(ppagecat, Treatment(reference=1))[T.5]",-0.06046213153343552,0.941329415044951
+M3 financial circumstances,"C(ppagecat, Treatment(reference=1))[T.6]",-0.3545139797942309,0.7015143104972055
+M3 financial circumstances,"C(ppagecat, Treatment(reference=1))[T.7]",-0.6154544085964191,0.5403952792481634
+M3 financial circumstances,"C(ppeducat, Treatment(reference=1))[T.2]",0.07178023307358901,1.0744191963115808
+M3 financial circumstances,"C(ppeducat, Treatment(reference=1))[T.3]",0.4552113441841221,1.5765065333151107
+M3 financial circumstances,"C(ppeducat, Treatment(reference=1))[T.4]",0.5410249229963164,1.7177665386921674
+M3 financial circumstances,"C(ppinc7, Treatment(reference=1))[T.2]",0.3619616490464705,1.4361438634176338
+M3 financial circumstances,"C(ppinc7, Treatment(reference=1))[T.3]",0.6086802895690463,1.83800416424286
+M3 financial circumstances,"C(ppinc7, Treatment(reference=1))[T.4]",0.3812040517709798,1.4640463161760737
+M3 financial circumstances,"C(ppinc7, Treatment(reference=1))[T.5]",0.5566406581736358,1.7448012602142784
+M3 financial circumstances,"C(ppinc7, Treatment(reference=1))[T.6]",0.5140403525140498,1.6720331692167767
+M3 financial circumstances,"C(ppinc7, Treatment(reference=1))[T.7]",0.3875007094478524,1.4732939988439082
+M3 financial circumstances,"C(ppemploy, Treatment(reference=1))[T.2]",0.02328720058153634,1.0235604644981302
+M3 financial circumstances,"C(ppemploy, Treatment(reference=1))[T.3]",-0.06378443085578206,0.938207226261889
+M3 financial circumstances,"C(L0_b, Treatment(reference=0))[T.1]",0.1338949337971393,1.143272694013391
+M3 financial circumstances,"C(EF1, Treatment(reference=0))[T.1]",-0.11066593092615809,0.8952377702321349
+M3 financial circumstances,"C(B2, Treatment(reference=1))[T.2]",-0.22343880438346655,0.799763832410913
+M3 financial circumstances,"C(B2, Treatment(reference=1))[T.3]",-1.1051147160720463,0.3311728892097986
+M3 financial circumstances,"C(B2, Treatment(reference=1))[T.4]",-2.2823312234742676,0.10204603709296596

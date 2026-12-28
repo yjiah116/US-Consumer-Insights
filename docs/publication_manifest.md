@@ -1,0 +1,21 @@
+# Proposed first-commit manifest
+
+The explicit list includes 124 files, including the public research FAQ, revised showcase report, presentation, charts and their rebuild scripts. Run `python src/check_publication.py` to recheck the current list and aggregate boundaries. The checks also inspect extractable PDF text and PowerPoint XML for specified secret and local-path patterns; they cannot guarantee the absence of every sensitive item. Inspect the proposed files and eventual staged diff before publication. No staging or publication was performed.
+
+No files have been staged or committed. [`publication_manifest.txt`](../publication_manifest.txt) is the explicit proposed file-by-file allowlist; it is a review proposal, not permission to publish. Validate the list with `python src/check_publication.py`, review each file and the staged diff, and obtain explicit approval before committing or publishing.
+
+The proposed set contains the application, source code, tests, approved aggregate tables, research and methods documentation, benchmark and model outputs, and dashboard screenshots. The dashboard consumes eight approved aggregate files: descriptive metrics, benchmark checks, standardized model estimates, model sensitivity summaries, historical SHED estimates, model-block estimates, CPI context and regional price parities. It does not require respondent-level data.
+
+Excluded: `data/raw/`, `data/processed/`, `data/interim/`, the private `reports/interview_preparation.md`, missing-tag sidecars, raw CSV/codebook copies at the project root, virtual environments, audit scratch copies, browser profiles, `.agents/`, `.codex/`, transient Impeccable state, secrets, and the Windows-specific browser-capture helper. `.gitignore` prevents ordinary staging but does not remove a file already committed or stop a force-add. This repository had no commits when reviewed; recheck history and the exact staged set before publication.
+
+The Federal Reserve's current removal notice and the downloaded files disagree about the presence of the unused `BK58` field. The approved research module explicitly selects its required columns, the model selects its own documented columns, and the dashboard loads only aggregate outputs; none uses that field. This document and the audit mention the field name to explain the discrepancy but do not reproduce its contents. The issue remains unresolved with the Federal Reserve. No permission to redistribute the original data is implied by approving an aggregate-only repository.
+
+The BNPL5 table uses primary plus complementary suppression. This protects against direct recovery by subtracting the displayed cells within the proposed aggregate table. It is not a claim of secrecy against the independently downloadable Federal Reserve public-use data or arbitrary external sources.
+
+## Final release review
+
+The 123 proposed paths were checked by file type, including aggregate CSV schemas, text, extractable PDF text, PowerPoint XML, image metadata and repository-relative Markdown links. The document author is intentionally identified in the PDF and presentation; generated chart metadata identifies Matplotlib, not a respondent. These checks cannot prove that every possible secret or sensitive detail is absent. Raw sources and individual records are not included.
+
+SHED is cited as requested in the 2025 codebook. BLS asks for source attribution for its public-domain material, and BEA permits reuse of its published material unless otherwise stated, with source attribution and no implication of endorsement. See the [BLS policy](https://www.bls.gov/bls/linksite.htm) and [BEA policy](https://www.bea.gov/help/faq/147). Third-party source data are not relicensed here. No project code or documentation license has been selected; repository visibility alone does not grant an open-source license. The owner may choose one separately before inviting reuse.
+
+The tested local installation uses `requirements-lock.txt` with Python 3.12.4. Streamlit Community Cloud normally discovers the root `requirements.txt`, which contains version ranges rather than the exact local lock; deployment and its resolved environment have not been tested. A new deployment should verify its installed versions and application behavior before sharing the URL.

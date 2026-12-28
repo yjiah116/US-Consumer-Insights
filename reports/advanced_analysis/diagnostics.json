@@ -1,0 +1,31 @@
+{
+  "source_rows": 12934,
+  "complete_cases": 12934,
+  "excluded_missing": 0,
+  "outcome_imputed_included": 52,
+  "model_converged": {
+    "M1 demographics": true,
+    "M2 economic and household": true,
+    "M3 financial circumstances": true
+  },
+  "exclude_any_flagged_n": 12667,
+  "flagged_survey_variables": [
+    "INF3_e",
+    "L0_b",
+    "EF1",
+    "B2"
+  ],
+  "weight_sum": 12933.9866,
+  "min_predicted": 0.0848339558835827,
+  "max_predicted": 0.8586715898230718,
+  "predicted_below_0_05": 0,
+  "predicted_above_0_95": 0,
+  "max_vif": 7.919399092634047,
+  "max_cooks_distance": 0.0010663372311932784,
+  "cooks_over_4_over_n": 374,
+  "max_weighted_hat": 0.011004256630428377,
+  "minimum_observed_predictor_level_count": 472,
+  "minimum_age_income_cell_n": 12,
+  "sensitivity_top_cook_removed": 129,
+  "missing_data_note": "All model variables have complete released values; missing-data alternatives not estimable. Official imputation is separately checked for outcome."
+}
