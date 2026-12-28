@@ -2,6 +2,10 @@
 
 **Yukari “Jiah” Teranishi** | Independent research | December 2026
 
+[Explore the live consumer insights dashboard](https://yjiah-consumer-insights.streamlit.app/)
+
+![Consumer insights dashboard overview](reports/dashboard/screenshots/overview-desktop.png)
+
 I used the Federal Reserve's 2025 Survey of Household Economics and Decisionmaking (SHED) to study how U.S. adults adjusted to higher prices, delayed major purchases, and used Buy Now, Pay Later (BNPL). This independent project connects my background in marketing and business analytics with questions for consumer insights and retail marketing teams.
 
 ## Why I chose this research
@@ -13,8 +17,6 @@ I lived in Arkansas before moving to Northern Virginia in 2022. Differences in l
 SHED provides a national survey, published weights, and documented questions on price responses and payment choices. Earlier SHED releases provide historical context; BLS CPI describes price changes over time, while BEA regional price parities compare price levels across places. Neither source identifies individual SHED respondents' local experiences.
 
 The [research reflection](reports/research_reflection.md) explains my motivation and the limits of what this survey can answer. A [follow-up questionnaire](docs/proposed_consumer_questionnaire.md) is proposed research; it has not been fielded.
-
-![Consumer insights dashboard overview](reports/dashboard/screenshots/overview-desktop.png)
 
 ## Key findings
 
@@ -64,7 +66,7 @@ python -m pip install -r requirements-lock.txt
 python -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-The dashboard does not need respondent-level data. Non-Windows execution and a complete assistive-technology review have not been verified. No public demo has been deployed.
+The dashboard does not need respondent-level data. Non-Windows execution and a complete assistive-technology review have not been verified.
 
 ## Business applications
 
